@@ -6,7 +6,7 @@ personal configuration and dotfiles
 installation is done using [zero.sh](https://github.com/zero-sh/zero.sh).
 
 ### Steps
-the following steps will happend when you install:
+the following steps will happen when you install:
 
 1. download and install macos updates
 2. download and install appstore updates
@@ -18,7 +18,7 @@ the following steps will happend when you install:
 
 to install run the following:
 ```bash
-git clone --recursive https://github.com/tvaintrob/dotfiles ~/.dotfiles
+git clone --recursive https://github.com/razlo/dotfiles ~/.dotfiles
 caffeinate ~/.dotfiles/zero/setup
 ```
 
