@@ -9,6 +9,7 @@ export ZSH="$HOME/.oh-my-zsh"
 export ZSH_COMPDUMP="$ZSH/cache/.zcompdump-$HOST"
 export XDG_CONFIG_HOME="$HOME/.config"
 export ASDF_GOLANG_MOD_VERSION_ENABLED=true
+# export FZF_DEFAULT_OPTS="--style=full"
 
 ZSH_THEME="powerlevel10k/powerlevel10k"
 COMPLETION_WAITING_DOTS="true"
@@ -63,6 +64,7 @@ source <(fzf --zsh)
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 
 compdef kubecolor=kubectl
+compdef awslocal=aws
 
 # bun completions
 [ -s "/Users/tvaintrob/.bun/_bun" ] && source "/Users/tvaintrob/.bun/_bun"
@@ -70,3 +72,17 @@ compdef kubecolor=kubectl
 # bun
 export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
+
+# Harmony Development Environment
+[[ -f ~/.harmony/config/environment.sh ]] && source ~/.harmony/config/environment.sh
+
+fpath+=~/.zfunc; autoload -Uz compinit; compinit
+
+# zstyle ':completion:*' menu select
+
+# Harmony Navigation System
+if [[ -f "$HOME/.harmony/harmony_navigation.sh" ]]; then
+    source "$HOME/.harmony/harmony_navigation.sh"
+fi
+
+ulimit -n 16000
