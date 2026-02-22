@@ -86,3 +86,9 @@ if [[ -f "$HOME/.harmony/harmony_navigation.sh" ]]; then
 fi
 
 ulimit -n 16000
+
+# opencode
+export PATH=/Users/tvaintrob/.opencode/bin:$PATH
+
+# sst
+export PATH=/Users/tvaintrob/.sst/bin:$PATH

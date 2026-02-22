@@ -25,3 +25,6 @@ alias t="tui-runner"
 
 alias gpc="gh pr create"
 alias gpv="gh pr view --web"
+
+alias oc="opencode"
+alias claude="claude --allow-dangerously-skip-permissions"
