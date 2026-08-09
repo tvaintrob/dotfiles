@@ -1,0 +1,23 @@
+onboarding = false
+# iTerm-style cmd shortcuts. Requires the "herdr" iTerm2 dynamic profile,
+# which forwards these cmd chords as CSI-u escape sequences.
+# Prefix mode (ctrl+b) still works for everything not bound here.
+
+[keys]
+new_tab = "cmd+t"
+close_tab = "cmd+shift+w"
+previous_tab = "cmd+shift+["
+next_tab = "cmd+shift+]"
+split_vertical = "cmd+d"
+split_horizontal = "cmd+shift+d"
+close_pane = "cmd+w"
+focus_pane_left = "cmd+alt+left"
+focus_pane_down = "cmd+alt+down"
+focus_pane_up = "cmd+alt+up"
+focus_pane_right = "cmd+alt+right"
+zoom = "cmd+shift+enter"
+cycle_pane_previous = "cmd+["
+cycle_pane_next = "cmd+]"
+
+[keys.indexed]
+tabs = "cmd"  # cmd+1..9 switches tabs

@@ -1,0 +1,38 @@
+{
+  "Profiles": [
+    {
+      "Name": "herdr",
+      "Guid": "herdr-cmd-keys",
+      "Dynamic Profile Parent Name": "Default",
+      "Keyboard Map": {
+        "0x74-0x100000": { "Action": 10, "Text": "[116;9u" },
+        "0x77-0x100000": { "Action": 10, "Text": "[119;9u" },
+        "0x64-0x100000": { "Action": 10, "Text": "[100;9u" },
+        "0x64-0x120000": { "Action": 10, "Text": "[100;10u" },
+        "0x44-0x120000": { "Action": 10, "Text": "[100;10u" },
+        "0x77-0x120000": { "Action": 10, "Text": "[119;10u" },
+        "0x57-0x120000": { "Action": 10, "Text": "[119;10u" },
+        "0x31-0x100000": { "Action": 10, "Text": "[49;9u" },
+        "0x32-0x100000": { "Action": 10, "Text": "[50;9u" },
+        "0x33-0x100000": { "Action": 10, "Text": "[51;9u" },
+        "0x34-0x100000": { "Action": 10, "Text": "[52;9u" },
+        "0x35-0x100000": { "Action": 10, "Text": "[53;9u" },
+        "0x36-0x100000": { "Action": 10, "Text": "[54;9u" },
+        "0x37-0x100000": { "Action": 10, "Text": "[55;9u" },
+        "0x38-0x100000": { "Action": 10, "Text": "[56;9u" },
+        "0x39-0x100000": { "Action": 10, "Text": "[57;9u" },
+        "0x5b-0x120000": { "Action": 10, "Text": "[91;10u" },
+        "0x7b-0x120000": { "Action": 10, "Text": "[91;10u" },
+        "0x5d-0x120000": { "Action": 10, "Text": "[93;10u" },
+        "0x7d-0x120000": { "Action": 10, "Text": "[93;10u" },
+        "0xf700-0x180000": { "Action": 10, "Text": "[1;11A" },
+        "0xf701-0x180000": { "Action": 10, "Text": "[1;11B" },
+        "0xf702-0x180000": { "Action": 10, "Text": "[1;11D" },
+        "0xf703-0x180000": { "Action": 10, "Text": "[1;11C" },
+        "0xd-0x120000": { "Action": 10, "Text": "[13;10u" },
+        "0x5b-0x100000": { "Action": 10, "Text": "[91;9u" },
+        "0x5d-0x100000": { "Action": 10, "Text": "[93;9u" }
+      }
+    }
+  ]
+}

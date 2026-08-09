@@ -30,7 +30,13 @@ first, start tmux, then use `prefix` + `I` (capital i) to install all plugins (p
 
 #### Enable iTerm settings sync
 
+setup already imports the settings once (see [run/after/setup_iterm.sh](./run/after/setup_iterm.sh)). to keep them synced back to the repo:
+
 1. go to `iTerm2` > `Settings` > `General` > `Preferences`
 2. mark `Load preferences from a custom folder or URL`
-3. point folder to the cloned repo location (`$HOME/.dotfiles` if followed the instructions)
+3. point folder to `$HOME/.dotfiles/terminal` (where the plist lives)
 4. set `Save changes` to `Automatically`
+
+#### Herdr
+
+installed via brew, config is symlinked from [symlinks/herdr](./symlinks/herdr/), including the `herdr` iTerm2 dynamic profile that forwards cmd-key chords (the iTerm settings set it as the default profile)
