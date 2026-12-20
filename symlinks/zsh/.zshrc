@@ -76,6 +76,17 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 # Harmony Development Environment
 [[ -f ~/.harmony/config/environment.sh ]] && source ~/.harmony/config/environment.sh
 
+# Secrets: never hardcode them in this file, it is committed to a public repo.
+# Store one in the macOS Keychain with: security add-generic-password -a "$USER" -s <service> -w
+_keychain_export() {
+    local value
+    value="$(security find-generic-password -s "$2" -w 2>/dev/null)" && export "$1=$value"
+}
+_keychain_export GEMINI_API_KEY gemini-api-key
+
+# Machine-local, untracked overrides
+[[ -f ~/.zshrc.local ]] && source ~/.zshrc.local
+
 fpath+=~/.zfunc; autoload -Uz compinit; compinit
 
 # zstyle ':completion:*' menu select

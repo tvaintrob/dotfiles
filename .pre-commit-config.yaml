@@ -1,0 +1,8 @@
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.1
+    hooks:
+      # Uses the gitleaks binary from the Brewfile. Upstream's definition omits
+      # pass_filenames, which makes gitleaks scan the wrong path and always pass.
+      - id: gitleaks-system
+        pass_filenames: false
